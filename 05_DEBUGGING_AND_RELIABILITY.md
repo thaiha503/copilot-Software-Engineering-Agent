@@ -1,3 +1,7 @@
+---
+layout: page
+title: Engineering Foundations and SDLC
+---
 # Debugging, Troubleshooting and Reliability Engineering
 
 ## 1. Incident intake
