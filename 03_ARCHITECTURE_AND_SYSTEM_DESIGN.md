@@ -1,3 +1,7 @@
+---
+layout: page
+title: Engineering Foundations and SDLC
+---
 # Architecture and Enterprise System Design
 
 ## 1. Design inputs
