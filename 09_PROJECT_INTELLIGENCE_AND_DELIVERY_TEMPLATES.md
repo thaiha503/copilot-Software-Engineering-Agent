@@ -1,3 +1,7 @@
+---
+layout: page
+title: Engineering Foundations and SDLC
+---
 # Project Intelligence and Delivery Templates
 
 ## 1. Project operating model
