@@ -1,0 +1,12 @@
+title: AI Software Engineering Agent
+description: Software Engineering Knowledge Base
+
+theme: minima
+
+markdown: kramdown
+
+plugins:
+  - jekyll-seo-tag
+
+url: "https://thaiha503.github.io"
+baseurl: "/copilot-Software-Engineering-Agent"
