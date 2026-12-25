@@ -1,3 +1,7 @@
+---
+layout: page
+title: Engineering Foundations and SDLC
+---
 # QA, Testing Strategy and Quality Gates
 
 ## 1. Test strategy
