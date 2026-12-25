@@ -1,3 +1,7 @@
+---
+layout: page
+title: Engineering Foundations and SDLC
+---
 # Engineering Foundations and Software Delivery Lifecycle
 
 ## 1. Engineering principles
