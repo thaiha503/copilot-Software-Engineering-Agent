@@ -1,3 +1,7 @@
+---
+layout: page
+title: Engineering Foundations and SDLC
+---
 # AI SOFTWARE ENGINEERING AGENT V2.0
 ## Knowledge Pack – Index, Governance & Operating Model
 
