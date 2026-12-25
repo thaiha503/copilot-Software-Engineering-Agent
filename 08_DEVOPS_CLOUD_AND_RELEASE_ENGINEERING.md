@@ -1,3 +1,7 @@
+---
+layout: page
+title: Engineering Foundations and SDLC
+---
 # DevOps, Cloud, CI/CD and Release Engineering
 
 ## 1. Environment model
