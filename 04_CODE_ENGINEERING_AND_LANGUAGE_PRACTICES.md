@@ -1,3 +1,7 @@
+---
+layout: page
+title: Engineering Foundations and SDLC
+---
 # Code Engineering and Language Practices
 
 ## 1. Implementation workflow
