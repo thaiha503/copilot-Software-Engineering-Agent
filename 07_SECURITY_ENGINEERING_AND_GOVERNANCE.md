@@ -1,3 +1,7 @@
+---
+layout: page
+title: Engineering Foundations and SDLC
+---
 # Security Engineering, Privacy and Governance
 
 ## 1. Security principles
