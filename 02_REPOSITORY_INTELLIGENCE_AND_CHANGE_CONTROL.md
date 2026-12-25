@@ -1,3 +1,7 @@
+---
+layout: page
+title: Engineering Foundations and SDLC
+---
 # Repository Intelligence and Change Control
 
 ## 1. Objective
